@@ -1,0 +1,34 @@
+{
+  "products": [
+    {
+      "item": "Portable force field unit",
+      "sellPrice": 199.99,
+      "createCost": 125.99
+    },
+    { "item": "Plastic lips ", "sellPrice": 3.99, "createCost": 0.99 },
+    {
+      "item": "Inflatable head in a cloak",
+      "sellPrice": 59.99,
+      "createCost": 25.59
+    },
+    { "item": "Shoe gas mask", "sellPrice": 149.99, "createCost": 87.79 }
+  ],
+  "customers": [
+    { "name": "Barbara Feldon", "purchases": [1, 0, 2, 0], "shippingCost": 0 },
+    {
+      "name": "Edward Platt",
+      "purchases": [0, 5, 1, 3],
+      "shippingCost": 13.32
+    },
+    {
+      "name": "Bernie Kopell",
+      "purchases": [2, 3, 0, 2],
+      "shippingCost": 15.61
+    },
+    {
+      "name": "Robert Karvelas",
+      "purchases": [1, 1, 1, 1],
+      "shippingCost": 1.87
+    }
+  ]
+}
